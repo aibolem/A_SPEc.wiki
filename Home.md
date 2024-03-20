@@ -1,4 +1,4 @@
-[Welcome to the A_SPE©т® wiki!
+[Welcome to the A_SPE©т® wiki! А ДРЕС ключик. как? см. ниже
 ](https://github.com/aibolem/A_SPEc/wiki/)
 
 Дорогие потомки, нåтеслიвеби и намне©lub_Э€ჼи ... 
