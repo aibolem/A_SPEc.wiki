@@ -1,4 +1,4 @@
-[Welcome to the A_SPEc wiki!
+[Welcome to the A_SPE©т® wiki!
 ](https://github.com/aibolem/A_SPEc/wiki/)
 
 Дорогие потомки, нåтеслიвеби и намне©lub_Э€ჼи ... 
