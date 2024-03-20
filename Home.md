@@ -3,6 +3,12 @@
 
 Дорогие потомки, нåтеслიвеби и намне©lub_Э€ჼи ... 
 
+https://aibolem.github.io/A_SPEc/barion_particles/index.html
+
+https://aibolem.github.io/A_SPEc/barion_particles/default.htm
+
+Слушайте и одновременно щадите глаза
+
 on wordiginal nuclear fysic [ჼ₽h¥$i©] or if we explore deeper, we will understand, that Å_SPE©т℞ or Å_$₽€©т℞ by SolAR ©°lA℞ Adress or Å_Д₽€© where ©т = кЛЮЧи ЦТ, тойсть ентрального телевиДения, А символ ДоллАР $=Д; Д каторый есть эраклоглифф обазначающий ядерные станции трубы ... 
 
 ჼ₽h¥$i© with nanno baryon ჼ, wich is also used to mark ⚛ nuclear ...
