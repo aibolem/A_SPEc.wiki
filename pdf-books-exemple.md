@@ -5,7 +5,7 @@ https://aibolem.github.io/A_SPEc/TROIOBI/01.10.13.pdf
 
 https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/persons/r948d.pdf
 
-![image](https://github.com/aibolem/A_SPEc/assets/102619282/9b659464-ccbd-46a5-9a90-87bc151c5ccf)
+![image](https://github.com/aibolem/A_SPEc/assets/102619282/06452bae-23bb-41c8-971c-70cecffaf1f6)
 
 https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/persons/r948c.pdf
 
