@@ -12,4 +12,11 @@ like that: https://aibolem.github.io/A_SPEc/TROIOBI/01.11.16.pdf
 энергий в дисперсионной
 оптической модели  68 📄 page's
 
+![image](https://github.com/aibolem/A_SPEc/assets/102619282/d1d6be23-dcd9-46e0-8027-85c0c82c4582)
+
+
 or look for book in main texts and pages, there are all too, or relative all ...
+
+გინდ ფიზიკის ფაკuლტეxტი დაამთავრონ რამოდენიმეჯერ, მულტიპლეს ცხოვრებებში. ბიჯ ბიჯ თუ არ არის მისული სულერთია ... არადა ... 
+
+დაიას ჯირითი თუ ქვირიითიი?
