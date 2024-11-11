@@ -1,6 +1,6 @@
-# ГОСТ Государственные стандарт 
+# [ГОСТ Государственные стандарт](https://github.com/aibolem/A_SPEc/wiki/STANDART_%D0%B3%D0%9E%D0%A1%D1%82_%D0%93%D0%9E%D0%A1%D0%A2_ISO)
 
-STANDART гОСт ГОСТ ISO
+## STANDART гОСт ГОСТ ISO
 
 
 
