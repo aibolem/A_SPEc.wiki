@@ -26,4 +26,4 @@ https://rutracker.org/forum/viewtopic.php?t=745296
 [База №2 «Техническая документация» [917 Гб].](https://rutracker.org/forum/viewtopic.php?t=936158) База содержит нормативные документы в разных областях, в основном в строительстве, формат файлов HTML, PDF и GIF.
 [Видеоурок по установке сетевой версии от Павла Жилина](https://www.youtube.com/watch?v=y01FLc9JAwQ)
 
-Информационная система «Ёшкин Кот» с обновлениями до 01.06.2024
+Информационная система «[Ёшкин Кот](https://files.stroyinf.ru)[https://files.stroyinf.ru](https://files.stroyinf.ru/cgi-bin/ecat/ecat.fcgi?b=2&c2=3&cid=0&f2=3&f3=0&f4=1&ft=64515&f1=&p=2848)» с обновлениями до 01.06.2024
