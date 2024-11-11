@@ -1,0 +1,29 @@
+# ГОСТ Государственные стандарт 
+
+STANDART гОСт ГОСТ ISO
+
+
+
+https://files.stroyinf.ru/cgi-bin/ecat/ecat.fcgi?b=2&c2=3&cid=0&f2=3&f3=0&f4=1&ft=64515&f1=&p=2848
+
+![image](https://github.com/user-attachments/assets/6ab66dfb-47e3-430c-9517-ef40a71a413f)
+
+
+https://www.youtube.com/watch?v=y01FLc9JAwQ
+
+![image](https://github.com/user-attachments/assets/0bfb4215-c315-4493-8b7e-b274392ab5e2)
+
+https://rutracker.org/forum/viewtopic.php?t=745296
+
+[База №0:](https://rutracker.org/forum/viewtopic.php?t=936158) 01.06.2024 г. (50341 документов)
+[База №1:](https://rutracker.org/forum/viewtopic.php?t=936158) 17.06.2011 г. (23952 документов)
+[База №2:](https://rutracker.org/forum/viewtopic.php?t=936158) 01.01.2021 г. (149109 документов)
+
+
+Система представляет собой оболочку к которой подключаются текстовые базы. На данном этапе система поддерживает установку трёх баз:
+[База №0 «Государственные стандарты» [191 Гб].](https://rutracker.org/forum/viewtopic.php?t=936158) База содержит все действующие ГОСТы и аутентична официальной базе Госстандарта.
+[База №1 «Строительная документация» [14 Гб].](https://rutracker.org/forum/viewtopic.php?t=936158) База содержит нормативные документы в строительстве в формате HTML.
+[База №2 «Техническая документация» [917 Гб].](https://rutracker.org/forum/viewtopic.php?t=936158) База содержит нормативные документы в разных областях, в основном в строительстве, формат файлов HTML, PDF и GIF.
+[Видеоурок по установке сетевой версии от Павла Жилина](https://www.youtube.com/watch?v=y01FLc9JAwQ)
+
+Информационная система «Ёшкин Кот» с обновлениями до 01.06.2024
