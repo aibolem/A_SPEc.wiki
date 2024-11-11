@@ -53,3 +53,9 @@ ________________
 ![image](https://github.com/user-attachments/assets/ed5844f7-d6ce-4908-8528-7c891fa7b50d)
 
 [Ускоряем YouTube обратно ⚡](https://vk.com/wall-37865546_6409)
+
+book ГОСТ_28397-89_ISO_2382_15__85_ЯЗЫКИ_ПРОГРАММИРОВАНИЯ:
+
+https://aibolem.github.io/A_SPEc/docs/ГОСТ_28397-89_ISO_2382_15__85_ЯЗЫКИ_ПРОГРАММИРОВАНИЯ.pdf
+
+
