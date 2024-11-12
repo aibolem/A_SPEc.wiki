@@ -11,7 +11,7 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys//028.htm
 https://aibolem.github.io/A_SPEc/docs/ГОСТ_28397_89_ISO_2382_15__85_ЯЗЫКИ_ПРОГРАММИРОВАНИЯ.pdf
 
 
-small differances between links, give huge understandning of all gående ...
+small differances between links, give huge understandning of allt gående ...
 
 
 https://aibolem.github.io/A_SPEc/docs/ГОСТ_28397-89_ISO_2382_15__85_ЯЗЫКИ_ПРОГРАММИРОВАНИЯ.pdf
