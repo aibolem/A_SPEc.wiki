@@ -3,6 +3,11 @@
 
 Дорогие потомки, нåтеслიвеби и намне©lub_Э€ჼи ... 
 
+https://aibolem.github.io/A_SPEc/barion_particles/e143.htm
+
+![image](https://github.com/user-attachments/assets/28ee9c95-5613-410b-91e1-357b2edb85e6)
+
+
 https://aibolem.github.io/A_SPEc/barion_particles/index.html
 
 https://aibolem.github.io/A_SPEc/barion_particles/default.htm
