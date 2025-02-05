@@ -6,6 +6,8 @@ look uPp direct on d'wordginal PhysiChemie enad dialektet:
 
 Audioready page under development to get så kallad preliminerad översicht över grejer går ej att översättas, men det var tålkad ändå, då intresserade folk kan bestämma var ska de börja att lära sig ...
 
+data accesses: https://www.swpc.noaa.gov/content/data-access
+
 https://aibolem.github.io/A_SPEc/barion_particles/index.html
 
 ![image](https://github.com/user-attachments/assets/c4a37125-b2e5-469f-a601-e1347a7d2b21)
