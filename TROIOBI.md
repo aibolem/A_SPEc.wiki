@@ -9,6 +9,7 @@
 
 ![image](https://github.com/user-attachments/assets/5e8bb5ce-92c5-41be-a8eb-8a69fbdebe7f)
 
+data accesses: https://www.swpc.noaa.gov/content/data-access
 
 
 https://aibolem.github.io/A_SPEc/TROIOBI/01.10.13.pdf
