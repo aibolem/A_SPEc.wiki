@@ -1,9 +1,9 @@
 [Welcome to the A_SPE©т® wiki! А ДРЕС ключик. как? см. ниже
 ](https://github.com/aibolem/A_SPEc/wiki/TROIOBI)
 
-# Энергетические ядерные реакторы 
+# [Энергетические ядерные реакторы](https://aibolem.github.io/A_SPEc/TROIOBI/01.10.13.pdf) 
 
-## ПРОЕКТ 230199 илижек дваждый 301+99 тОйсть Fýrahundrað 
+## ПРОЕКТ 230199 илижек дваждый 301+99 тОйсть Fýrahundrað ЧØØ 400 
 
 [vierhundertstens er anderes](https://www.woerter.ru/narechija/vierhundertstens.htm)
 
