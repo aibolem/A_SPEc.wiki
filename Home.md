@@ -63,8 +63,7 @@ ___
 
 #### К.C. Грамматикати 
 
-# [Первая секунда Вселенной 
-](https://aibolem.github.io/A_SPEc/students/students/bb.html)
+# [Первая секунда Вселенной](https://aibolem.github.io/A_SPEc/students/students/bb.html)
 
 Введение     
 
