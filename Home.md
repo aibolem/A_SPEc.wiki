@@ -57,9 +57,14 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/index.html
 
 ![image](https://github.com/aibolem/A_SPEc/assets/102619282/36b3a7dc-f35e-4259-abe3-c03713cbafb3)
 
+___
+___
+
+
 #### К.C. Грамматикати 
 
-# Первая секунда Вселенной 
+# [Первая секунда Вселенной 
+](https://aibolem.github.io/A_SPEc/students/students/bb.html)
 
 Введение     
 
@@ -69,6 +74,12 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/index.html
 
 ![image](https://github.com/user-attachments/assets/9c1f4f65-0be8-41e8-9409-e7dcce34695d)
 
+https://aibolem.github.io/A_SPEc/students/students/bb.html
+
+___
+
+## Материалы студенческого семинара
+
 
 https://aibolem.github.io/A_SPEc/students/index.htm
 
@@ -77,5 +88,28 @@ https://aibolem.github.io/A_SPEc/students/index.htm
 ![image](https://github.com/user-attachments/assets/66b66993-6e2f-4edc-a9b7-20aade4ef633)
 ![image](https://github.com/user-attachments/assets/b41ff325-907b-4e27-a1ad-be66fc451cce)
 ![image](https://github.com/user-attachments/assets/58bf9c0a-8600-42c5-bf88-a8a126855aed)
+
+
+https://en.wikipedia.org/wiki/Chronology_of_the_universe#The_very_early_universe
+
+![image](https://github.com/user-attachments/assets/2654a562-645e-48d7-a9f0-4b20989b8085)
+
+[CMB](https://en.wikipedia.org/wiki/Cosmic_microwave_background) Images IMAGES > CMB IMAGES > NINE YEAR MICROWAVE SKY [http://map.gsfc.nasa.gov/media/121238/index.html](https://map.gsfc.nasa.gov/media/121238/index.html) Nine Year Microwave Sky The detailed, all-sky picture of the infant universe created from nine years of WMAP data. The image reveals 13.77 billion year old temperature fluctuations (shown as color differences) that correspond to the seeds that grew to become the galaxies. The signal from our galaxy was subtracted using the multi-frequency data. This image shows a temperature range of ± 200 microKelvin. Credit: NASA / WMAP Science Team WMAP # 121238 Image Caption 9 year WMAP image of background cosmic radiation (2012)
+
+
+![image](https://github.com/user-attachments/assets/29aaf4ae-9c85-4d43-9a07-b45ff4c919ac)
+
+[More details](https://commons.wikimedia.org/wiki/File:Look-back_time_by_redshift.png)
+The [lookback time](https://en.wikipedia.org/wiki/Cosmic_time) of extragalactic observations by their redshift up to z=20.[[9]](https://en.wikipedia.org/wiki/Chronology_of_the_universe#cite_note-Pilipenko-9)
+
+
+
+Diagram of evolution of the (observable part) of the universe from the [Big Bang](https://en.wikipedia.org/wiki/Big_Bang) (left), the [CMB](https://en.wikipedia.org/wiki/Cosmic_microwave_background)-reference afterglow, to the present
+
+https://ru.wikipedia.org/wiki/Грамматикати,_Иван_Николаевич
+
+![image](https://github.com/user-attachments/assets/efb87962-a1b9-4ac6-8a23-061a79a84d19)
+
+
 
 
