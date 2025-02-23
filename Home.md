@@ -56,3 +56,26 @@ so, I feelling it sciense my own and want to schare with you ...
 https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/index.html
 
 ![image](https://github.com/aibolem/A_SPEc/assets/102619282/36b3a7dc-f35e-4259-abe3-c03713cbafb3)
+
+#### К.C. Грамматикати 
+
+# Первая секунда Вселенной 
+
+Введение     
+
+Этот реферат повествует об истории развития Вселенной с самых первых моментов ее существования. Для начала стоит определиться с временными масштабами, о которых пойдет речь.     
+
+На Рис.1 изображена схема ветвления частиц и сил по мере удаления от момента большого взрыва. Эта схема обобщает все этапы, о которых пойдет речь ниже.
+
+![image](https://github.com/user-attachments/assets/9c1f4f65-0be8-41e8-9409-e7dcce34695d)
+
+
+https://aibolem.github.io/A_SPEc/students/index.htm
+
+![image](https://github.com/user-attachments/assets/3c233b38-541e-4986-a868-dbd9aef07fe9)
+![image](https://github.com/user-attachments/assets/22958efa-8509-4088-a0a0-3c5e2ca49baf)
+![image](https://github.com/user-attachments/assets/66b66993-6e2f-4edc-a9b7-20aade4ef633)
+![image](https://github.com/user-attachments/assets/b41ff325-907b-4e27-a1ad-be66fc451cce)
+![image](https://github.com/user-attachments/assets/58bf9c0a-8600-42c5-bf88-a8a126855aed)
+
+
