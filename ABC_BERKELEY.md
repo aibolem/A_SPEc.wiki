@@ -1,7 +1,7 @@
-[Welcome to the abc wiki!
-](https://github.com/barionleg/abc/wiki/Home/)
+[Welcome to the abc-berkeley wiki!
+](https://github.com/barionleg/abc-berkeley/wiki/Home/)
 
-https://barionleg.github.io/abc/src/misc/bzlib/manualII.html
+https://barionleg.github.io/abc-berkeley/src/misc/bzlib/manualII.html
 
 ![image](https://github.com/user-attachments/assets/92b87c15-29e2-432d-b4f5-0ece1af9d802)
 
