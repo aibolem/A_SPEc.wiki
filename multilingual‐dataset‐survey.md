@@ -2,13 +2,15 @@
 
 https://barionleg.github.io/multilingual-dataset-survey/
 
-![image](https://github.com/user-attachments/assets/69138dbc-6efc-4b7c-bb8b-fc43bf5ed45e)
+
+
+![image](https://github.com/user-attachments/assets/0cea8a60-b941-4b07-b696-9899664c6ce0)
 
 
 https://barionleg.github.io/multilingual-dataset-survey/full-survey/
 
 
-![image](https://github.com/user-attachments/assets/0cea8a60-b941-4b07-b696-9899664c6ce0)
+![image](https://github.com/user-attachments/assets/1d0ad90f-60f6-4dad-8389-7a9caf4859bd)
 
 
 https://barionleg.github.io/multilingual-dataset-survey/add_dataset/
