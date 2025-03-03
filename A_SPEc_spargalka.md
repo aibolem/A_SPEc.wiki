@@ -78,4 +78,11 @@ Not applicable
 
 [Research Proposal CAL 6606](https://www.stsci.edu/jwst/science-execution/program-information?id=6606)
 
+#### [Надежная калибровка абсолютной плотности солнечного потока для широкополосной антенной решетки Murchison](https://iopscience.iop.org/article/10.3847/1538-4357/ac4bba#apjac4bbas5)
+
+https://iopscience.iop.org/article/10.3847/1538-4357/ac4bba#apjac4bbas5
+
+### [ЗВЕЗДЫ CALSPEC P177D И P330E](https://iopscience.iop.org/article/10.1088/0004-6256/149/4/122)
+
+
 [ИВО ЛÖЕВ](https://github.com/aibolem/A_SPEc/wiki/)
