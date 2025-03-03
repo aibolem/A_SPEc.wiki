@@ -1,4 +1,20 @@
+# [Å_$₽€₡_spargalka](https://github.com/aibolem/A_SPEc/wiki/A_SPEc_spargalka)
 
+på många språk tas hänsyn till fäder och mödrar grundarnas symboler, och inte bara från denna planet origami som världen kallar Boende och Vridande bÅPLANET ...
+
+во многих языках учтены трудовложения отцов и матерей основателей, и не только с данной планеты илижек как миР называет Боенде и Вриданде РЛАНЕТ ...
+
+მრავალ ენაზე გათვალისწინებულია დამფუძნებელი მამების და დედების შრომა და არა მხოლოდ ამ პლანეტის ორიგამი, როგორც მსოფლიო უწოდებს Boende-ს და Vridande RLANET-ს.
+
+As we know:
+
+ Å = Ångströmm symbol
+ $ = Де
+ ₽ = Re
+ € = ე [ЭE]
+ ₡ = ce or se 
+
+... tadah: Å_$₽€₡ or Ångströmm *SPECтгим* SPECтruм = AdRE©т, where ©т are not only letters or symbols, but also heraclogliff Nyckel; Key; Cle; გასაღები და გასაგები КЛЮЧ От ВселенскогОКлича нашых предков grqnd parants!
 
 
 Background:Two Micron All Sky Survey
@@ -62,3 +78,4 @@ Not applicable
 
 [Research Proposal CAL 6606](https://www.stsci.edu/jwst/science-execution/program-information?id=6606)
 
+[ИВО ЛÖЕВ](https://github.com/aibolem/A_SPEc/wiki/)
