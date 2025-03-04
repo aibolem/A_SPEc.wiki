@@ -104,4 +104,12 @@ on Physic Chemie db_ord_genial enad ძialect Русский
 
 1 Гомеобоксные белки. Гомеобокс состоит примерно из 180 пар оснований и кодирует домен из 60 аминокислот (гомеодомен), который при экспрессии (т. е. в виде белка) может связывать ДНК . Гены, содержащие гомеобокс, кодируют факторы транскрипции (гомеобокс-белки), которые обычно включают/выключают каскады других генов.
 
+# [Hox_gene](https://en.wikipedia.org/wiki/Hox_gene)
+
+https://en.wikipedia.org/wiki/Hox_gene
+
+![image](https://github.com/user-attachments/assets/9b223337-74d7-431e-979d-12a7dcfaf783)
+
+
+
 [იკაკო ბრიკაკო](https://www.google.com/search?q=180+base+pair+dna+sequence+Homeodomain+Hox&sca_esv=74940b13bb8c626e&sxsrf=AHTn8zpaGlJC1u2rVKNQH-RCZTX1BSDhmg%3A1741034327898&ei=VxPGZ5i8NounkdUPlJGO2Ac&ved=0ahUKEwjYw5-l4u6LAxWLU6QEHZSIA3sQ4dUDCBA&oq=180+base+pair+dna+sequence+Homeodomain+Hox&gs_lp=Egxnd3Mtd2l6LXNlcnAiKjE4MCBiYXNlIHBhaXIgZG5hIHNlcXVlbmNlIEhvbWVvZG9tYWluIEhveDIHECEYoAEYCkidO1CmA1imC3ABeAGQAQCYAYABoAHBAaoBAzEuMbgBDMgBAPgBAfgBApgCA6AC2QHCAgoQABiwAxjWBBhHwgIGEAAYFhgewgIIEAAYgAQYogTCAgUQABjvBZgDAIgGAZAGCJIHAzIuMaAHqQY&sclient=gws-wiz-serp)
