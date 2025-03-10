@@ -1,4 +1,9 @@
-[Atlas](https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/ATLAS/atlas1.htm)
+# [Atlas](https://github.com/aibolem/A_SPEc/wiki/Atlas)
+
+repos: https://github.com/aibolem/A_SPEc/wiki/Atlas
+
+
+https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/ATLAS/atlas1.htm
 
 Здесь я в кратце вам скожу дорогие мой рЛемянიЧØŒ как о СКОЛЯЙДВАРЕ тажеки [обь](https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%8C) извилистых речных потОКhов в н²œбÆ© ...  
 
