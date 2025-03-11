@@ -1,5 +1,4 @@
-[Welcome to the workshop2024-lesson-cms-detector wiki!
-](https://github.com/barionleg/workshop2024-lesson-cms-detector/wiki/Home)
+# [Welcome to the workshop2024-lesson-cms-detector wiki!](https://github.com/barionleg/workshop2024-lesson-cms-detector/wiki/Home)
 
 
 
