@@ -1,6 +1,14 @@
 # [Welcome to Wiki Å_$₽€c_html_pdf_books_ocr_abby_ewatno_1953.html](https://github.com/aibolem/A_SPEc/wiki/html_Pdf_books)
 
-## ABBY
+html_pdf_books on Å_$₽€c 
+
+Abby ocr_ed A_Pdf book of 1953: ТЕОРИЯ_ПЕРЕДАЧИ_ЭЛЕКТРИЧЕСКИХ_СИГНАЛОВ_ПРИ_НАЛИЧИИ_ПОМЕХ_1953
+
+https://aibolem.github.io/A_SPEc/html_pdf_books/ocr_abby/ТЕОРИЯ_ПЕРЕДАЧИ_ЭЛЕКТРИЧЕСКИХ_СИГНАЛОВ_ПРИ_НАЛИЧИИ_ПОМЕХ_1953_A.pdf
+
+hимик тавл менДе Лёв [html] и другие форматы для чтения и слушания воспаминании для кружков учённых илижек клавов [клубов ©lub; не забывайте чтО в бранде основой служит Либ, Либе, Либе_R_ти, а такжек символ икорипайт იcopyЯR ЯRLöv u gen предковიcopyЯR]
+
+## ABBY OCR
 
 https://aibolem.github.io/A_SPEc/html_pdf_books/ocr_abby/ewatno_1953.html
 
@@ -12,7 +20,7 @@ ___
 ___
 ===
 
-## Adobe
+## Adobe ocr
 
 https://aibolem.github.io/A_SPEc/html_pdf_books/ocr_adobe/ewatnois_1953.html
 
