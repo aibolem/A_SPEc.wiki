@@ -55,3 +55,19 @@ https://www.youtube.com/watch?v=oTXGpI2kmac
 
 ![image](https://github.com/user-attachments/assets/6516066f-3377-4e14-b637-35004fa2b40d)
 
+___
+___
+
+Energy Research Journal
+
+M:\WEB\CPECTrum\galexretty_moc\alexpetty\
+
+![image](https://github.com/user-attachments/assets/5f111a64-38e7-47b7-a11e-7af979107ce2)
+
+
+Calculateur loi d'Ohm
+
+https://www.digikey.fr/fr/resources/conversion-calculators/conversion-calculator-ohms?srsltid=AfmBOoqbzHXSm8J6TZdkbcbO0vkdaqYxL32xKCZ3UU25RXNGZq2XDeIX
+
+![image](https://github.com/user-attachments/assets/9bc62e31-8cce-4504-ab64-feb65f05e7c5)
+
