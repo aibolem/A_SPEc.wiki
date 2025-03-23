@@ -24,3 +24,5 @@ https://barionleg.github.io/vegas/doc/html/_sources/index.rst.txt
 
 ![image](https://github.com/user-attachments/assets/2fc75f99-0246-47c2-970d-7b08de246435)
 
+
+https://en.wikipedia.org/wiki/Monte_Carlo_algorithm
