@@ -5,7 +5,7 @@
 
 L:\PhichturPes\6228\images\-\j\js_modules
 
-see nedre
+[see nedre](https://github.com/aibolem/A_SPEc/wiki#:~:text=b_uclphys/index.html-,TbIic,-L%3A%5CPhichturPes%5C6228)
 
 https://aibolem.github.io/A_SPEc/barion_particles/e143.htm
 
@@ -118,7 +118,7 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/index.html
 
 ![image](https://github.com/user-attachments/assets/09fb4ed8-c52d-4579-90b2-2ac1ea42b748)
 
-TbIic
+[TbIic](https://github.com/aibolem/00/wiki)
 
 L:\PhichturPes\6228\images\-\j\js_modules
 
