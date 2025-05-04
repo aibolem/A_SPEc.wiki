@@ -3,6 +3,10 @@
 
 Дорогие потомки, нåтеслიвеби и намне©lub_Э€ჼи ... 
 
+L:\PhichturPes\6228\images\-\j\js_modules
+
+see nedre
+
 https://aibolem.github.io/A_SPEc/barion_particles/e143.htm
 
 ![image](https://github.com/user-attachments/assets/28ee9c95-5613-410b-91e1-357b2edb85e6)
@@ -114,6 +118,9 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/index.html
 
 ![image](https://github.com/user-attachments/assets/09fb4ed8-c52d-4579-90b2-2ac1ea42b748)
 
+TbIic
 
+L:\PhichturPes\6228\images\-\j\js_modules
 
+![image](https://github.com/user-attachments/assets/46cf24bb-58e1-491d-af2a-7509b0399518)
 
