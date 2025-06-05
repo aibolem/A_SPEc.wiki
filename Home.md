@@ -1,5 +1,6 @@
-[Welcome to the A_SPE©т® wiki! А ДРЕС ключик. как? см. ниже
-](https://github.com/aibolem/A_SPEc/wiki/)
+[Welcome to the A_SPE©т® wiki! А ДРЕС ключик. как? см. ниже](https://github.com/aibolem/A_SPEc/wiki/)
+
+lokal: E:\Users\***\ძღაwnloads\A_SPEc-gh-pages
 
 Дорогие потомки, нåтеслიвеби и намне©lub_Э€ჼи ... 
 
