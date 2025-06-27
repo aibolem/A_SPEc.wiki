@@ -194,6 +194,8 @@ https://aibolem.github.io/A_SPEc/docs/kodbok_RDKit.html
 
 ![image](https://github.com/user-attachments/assets/02a5642c-301c-4e3b-895e-8e762225800d)
 
+ЯRdkIT
+
 https://github.com/aibolem/A_SPEc/wiki/%D0%AFRdkIT
 
 ვინც იცნობს ჩემს ფართო ოჯახობას, მრავალი ბიძებით თუ დეიდა ძალო ბიცოლებით და ჩემი კუზინა კუზენებით, აგრეთვე ჩემს შიდა თუ გარე წრეებს, რომლებიც იდეალურად ერგებიან ჩემს TbIics &
