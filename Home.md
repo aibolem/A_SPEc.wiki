@@ -130,7 +130,7 @@ L:\PhichturPes\6228\images\-\j\js_modules
 ___
 ___
 
-# docs
+# [docs](https://github.com/aibolem/A_SPEc/blob/gh-pages/docs/readme.md)
 
 https://aibolem.github.io/A_SPEc/docs/ГОСТ_28397_89_ISO_2382_15__85_ЯЗЫКИ_ПРОГРАММИРОВАНИЯ.pdf
 
