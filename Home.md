@@ -127,3 +127,63 @@ L:\PhichturPes\6228\images\-\j\js_modules
 
 ![image](https://github.com/user-attachments/assets/46cf24bb-58e1-491d-af2a-7509b0399518)
 
+___
+___
+
+# docs
+
+https://aibolem.github.io/A_SPEc/docs/ГОСТ_28397_89_ISO_2382_15__85_ЯЗЫКИ_ПРОГРАММИРОВАНИЯ.pdf
+
+___
+
+https://github.com/barionleg/rdkit/wiki/tablE1
+
+
+https://aibolem.github.io/A_SPEc/docs/tablE1.html
+
+![image](https://github.com/user-attachments/assets/b9f0ab84-cb57-4196-a309-7b67743e32a3)
+
+# OBS!: screenshots may be shorter then webbsitey
+___
+
+https://github.com/barionleg/rdkit/wiki/delta_b_table
+
+https://aibolem.github.io/A_SPEc/docs/db_table.html
+
+![image](https://github.com/user-attachments/assets/a92a3e0f-a48b-40e0-adad-cec7c5b8f476)
+
+# OBS!: screenshots may be shorter then webbsitey
+
+этО касаеться всех мойх Артиклов. А ктО уж хочет напиться знаниями прямо из генетиск истОчника пусть приходят вместе смоей иколассница илижек другая моя h²орошая знакомая подруга
+___
+
+https://github.com/barionleg/rdkit/wiki/tablor
+
+
+https://aibolem.github.io/A_SPEc/docs/tablor.html
+
+![image](https://github.com/user-attachments/assets/20c5806e-fe45-48e2-b4ec-af44e85999ba)
+
+
+___
+
+https://aibolem.github.io/A_SPEc/docs/baryon_decuplet.svg
+
+<img src="https://github.com/aibolem/A_SPEc/blob/gh-pages/docs/baryon_decuplet.svg">
+
+Dekuplett der Baryonen mit JP =3⁄2+ 
+
+(nur leichte Quarks u, d und s)
+
+___
+
+https://aibolem.github.io/A_SPEc/docs/baryon_oqtet.svg
+
+
+<img src="https://github.com/aibolem/A_SPEc/blob/gh-pages/docs/baryon_oqtet.svg">
+
+Oktett der Baryonen mit JP =1⁄2+
+
+(nur leichte Quarks u, d und s)
+
+___
