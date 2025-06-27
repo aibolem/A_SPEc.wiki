@@ -1,5 +1,8 @@
 [A_SPEc ЯRdkIT](https://github.com/aibolem/A_SPEc/blob/gh-pages/docs/readme.md)
 
+АтОмМоЛЕКЮЛАЯRdkiT
+
+
 https://aibolem.github.io/A_SPEc/docs/kodbok_RDKit.html
 
 ![image](https://github.com/user-attachments/assets/13c4976f-43bc-487f-9308-4e7d4b8327b1)
