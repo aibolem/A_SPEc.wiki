@@ -2,6 +2,10 @@
 
 АтОмМоЛЕКЮЛАЯRdkiT
 
+lokalt: L:\Clones_github\AmЯRdkim_dÅctyloÅsciIogs_sc_rdkit\Article_1
+
+
+
 
 https://aibolem.github.io/A_SPEc/docs/kodbok_RDKit.html
 
