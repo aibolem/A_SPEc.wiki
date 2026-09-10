@@ -1,5 +1,6 @@
 # [Welcome to Wiki Å_$₽€c_html_pdf_books_ocr_abby_ewatno_1953.html](https://github.com/aibolem/A_SPEc/wiki/html_Pdf_books)
 
+
 html_pdf_books on Å_$₽€c 
 
 Abby ocr_ed A_Pdf book of 1953: ТЕОРИЯ_ПЕРЕДАЧИ_ЭЛЕКТРИЧЕСКИХ_СИГНАЛОВ_ПРИ_НАЛИЧИИ_ПОМЕХ_1953
