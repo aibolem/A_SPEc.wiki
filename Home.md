@@ -1,5 +1,7 @@
 [Welcome to the A_SPE©т® wiki! А ДРЕС ключик. как? см. ниже](https://github.com/aibolem/A_SPEc/wiki/)
 
+lokalt: G:/Clones_github/A_SPEC/A_SPEc-gh-pages/A_SPEc-gh-pages/index.html
+
 lokalt kore:  K:\Users\**\Мой%20диск_K\particles_barion\index.html
 
 lokal: E:\Users\***\ძღაwnloads\A_SPEc-gh-pages
