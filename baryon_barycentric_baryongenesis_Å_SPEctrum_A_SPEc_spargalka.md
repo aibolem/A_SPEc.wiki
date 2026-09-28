@@ -1,3 +1,6 @@
+[baryon_barycentric_baryongenesis_Å_SPEctrum_A_SPEc_spargalka](https://github.com/aibolem/A_SPEc/wiki/A_SPEc_spargalka
+)
+
 https://github.com/aibolem/A_SPEc/wiki/A_SPEc_spargalka
 
 vår temman är interreserande för mig och det är 
