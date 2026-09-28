@@ -1,4 +1,4 @@
-Welcome to the BrailleTermWeb wiki!
+[Welcome to the BrailleTermWeb wiki!](https://github.com/oliver-almaraz/BrailleTermWeb_Austereich/wiki)
 
 
 14 links
